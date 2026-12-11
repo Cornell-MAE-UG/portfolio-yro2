@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Ethics Essay
-image: /assets/images/RENDER9.jpg
+image: /assets/images/image.jpg
 ---
 
 In October 2018 and March 2019, two Boeing 737 MAX 8 aircraft crashed shortly after takeoff, killing 189 people on Lion Air Flight 610 and 157 on Ethiopian Airlines Flight 302. In both cases a faulty angle-of-attack (AOA) sensor sent bad data to the Maneuvering Characteristics Augmentation System (MCAS), which kept pushing the nose down while the pilots tried to recover. The FAA had certified the aircraft, and on paper it met the rules. Using the Luegenbiehl framework, I argue that the MAX failed because the certification system let compliance stand in for safety, and that the ASME Code of Ethics required engineers to refuse that substitution.
